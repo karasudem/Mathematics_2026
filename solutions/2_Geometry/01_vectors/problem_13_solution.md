@@ -1,10 +1,20 @@
-## Question
+Question
 
-For A = (0, 0, 0), B = (1, 2, 0), C = (0, 1, 1), and D = (2, 5, 1), use a cross product and a scalar triple-product check to decide whether the four points are coplanar.
+Given the following points:
 
-## Solution
+A = (0, 0, 0)
+B = (1, 2, 0)
+C = (0, 1, 1)
+D = (2, 5, 1)
 
-**Step 1: Construct the vectors**
+1. Construct the vectors AB and AC.
+2. Find the normal vector n = AB x AC using the cross product.
+3. Construct the vector AD and check whether AD dot n = 0.
+4. Based on this result, decide whether point D lies in the plane determined by A, B, and C. Justify your answer using the coplanarity criterion.
+
+Solution
+
+Step 1: Construct the vectors
 
 We construct three vectors starting from point A.
 
@@ -38,26 +48,25 @@ Therefore:
 
 AD = (2, 5, 1)
 
-**Step 2: Calculate the cross product**
+Step 2: Calculate the cross product
 
 The cross product of AB and AC gives a vector perpendicular to both vectors.
 
 Using the cross product formula:
 
-AB x AC = (AB2*AC3 - AB3*AC2,
-           AB3*AC1 - AB1*AC3,
-           AB1*AC2 - AB2*AC1)
+AB x AC = (AB2AC3 - AB3AC2,
+AB3AC1 - AB1AC3,
+AB1AC2 - AB2AC1)
 
 Substituting the components:
 
-AB x AC = (2*1 - 0*1,
-           0*0 - 1*1,
-           1*1 - 2*0)
+AB x AC = (21 - 01,
+00 - 11,
+11 - 20)
 
 Calculating each component:
 
 First component:
-
 2 - 0 = 2
 
 Second component:
@@ -74,7 +83,7 @@ n = AB x AC = (2, -1, 1)
 
 This vector is normal to the plane determined by points A, B, and C.
 
-**Step 3: Calculate the scalar triple product**
+Step 3: Calculate the scalar triple product
 
 Four points are coplanar if the scalar triple product of the three vectors AB, AC, and AD is zero.
 
@@ -86,15 +95,14 @@ Substituting the calculated vectors:
 
 (2, -1, 1) dot (2, 5, 1)
 
-= 2*2 + (-1)*5 + 1*1
+= 2*2 + (-1)5 + 11
 
 = 4 - 5 + 1
-
 = 0
 
 Therefore, the scalar triple product is zero.
 
-**Step 4: Interpret the result geometrically**
+Step 4: Interpret the result geometrically
 
 The cross product AB x AC gives a normal vector to the plane through A, B, and C.
 
@@ -106,7 +114,7 @@ Consequently, point D also belongs to this plane.
 
 Thus, all four points lie in the same plane.
 
-**Final Results**
+Final Results
 
 AB = (1, 2, 0)
 
@@ -120,7 +128,7 @@ AB x AC = (2, -1, 1)
 
 The four points A, B, C, and D are coplanar.
 
-## Conclusion
+Conclusion
 
 The cross product produces a normal vector to the plane determined by A, B, and C.
 
