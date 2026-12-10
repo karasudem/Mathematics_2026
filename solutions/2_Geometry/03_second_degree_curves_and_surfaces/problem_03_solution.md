@@ -15,9 +15,13 @@ x^2/a^2 + y^2/b^2 = 1
 
 Comparing the given equation with the standard form, we obtain:
 
-a^2 = 25  =>  a = 5
+a^2 = 25
 
-b^2 = 9   =>  b = 3
+a = 5
+
+b^2 = 9
+
+b = 3
 
 **Step 1: Find the semiaxis lengths.**
 
@@ -34,8 +38,8 @@ Therefore:
 - Center: C = (0, 0)
 - Horizontal semiaxis: a = 5
 - Vertical semiaxis: b = 3
-- Major axis length: 10
-- Minor axis length: 6
+- Major axis length: 2a = 10
+- Minor axis length: 2b = 6
 
 **Step 2: Find the intercepts with the coordinate axes.**
 
@@ -47,7 +51,7 @@ x^2/25 = 1
 
 x^2 = 25
 
-x = +/- 5
+x = ±5
 
 Therefore, the x-intercepts are:
 
@@ -61,7 +65,7 @@ y^2/9 = 1
 
 y^2 = 9
 
-y = +/- 3
+y = ±3
 
 Therefore, the y-intercepts are:
 
@@ -81,21 +85,9 @@ This means that the ellipse extends 5 units horizontally and 3 units vertically 
 
 Therefore, the major axis is horizontal.
 
-**Sketch:**
+## Sketch
 
-~~~text
-                       (0,3)
-                         |
-                  .------+------.
-              .-'        |        '-.
-           .'            |            '.
-(-5,0) ---+--------------C--------------+--- (5,0) ---- x
-           '.            |            .'
-              '-.        |        .-'
-                  '------+------'
-                         |
-                       (0,-3)
-~~~
+![Exercise 3 – Ellipse](images/exercise_03_ellipse.png)
 
 The ellipse is centered at (0, 0). Its horizontal intercepts are (-5, 0) and (5, 0), while its vertical intercepts are (0, 3) and (0, -3).
 
@@ -107,6 +99,8 @@ Its semiaxis lengths are:
 
 - Horizontal semiaxis: a = 5
 - Vertical semiaxis: b = 3
+
+The major axis length is 10, and the minor axis length is 6.
 
 The intercepts with the coordinate axes are:
 

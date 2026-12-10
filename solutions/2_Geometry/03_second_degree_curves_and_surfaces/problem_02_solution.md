@@ -1,7 +1,7 @@
 
 ## Question
 
-Reduce the equation
+Reduce
 
 x^2 + y^2 - 6x + 4y - 3 = 0
 
@@ -13,95 +13,83 @@ The given equation is:
 
 x^2 + y^2 - 6x + 4y - 3 = 0
 
-To find the canonical form, we use the method of completing the square.
+**1. Group the terms**
 
-First, move the constant term to the right side:
+First, group the terms containing x and y:
 
-x^2 + y^2 - 6x + 4y = 3
+(x^2 - 6x) + (y^2 + 4y) - 3 = 0
 
-Next, group the terms containing the same variable:
+Move the constant term to the right-hand side:
 
-(x^2 - 6x) + (y^2 + 4y) = 3
+x^2 - 6x + y^2 + 4y = 3
 
-**Step 1: Complete the square for x.**
+**2. Complete the square**
 
-Take half of the coefficient of x and square it:
+To complete the square for the x-terms, take half of the coefficient of x and square it:
 
--6 / 2 = -3
+(-6/2)^2 = 9
 
-(-3)^2 = 9
+For the y-terms:
 
-Therefore:
+(4/2)^2 = 4
 
-x^2 - 6x + 9 = (x - 3)^2
+Add these values to both sides of the equation:
 
-**Step 2: Complete the square for y.**
+x^2 - 6x + 9 + y^2 + 4y + 4 = 3 + 9 + 4
 
-Take half of the coefficient of y and square it:
-
-4 / 2 = 2
-
-2^2 = 4
-
-Therefore:
-
-y^2 + 4y + 4 = (y + 2)^2
-
-**Step 3: Add the missing values to both sides.**
-
-We add 9 and 4 to both sides to keep the equation balanced:
-
-(x^2 - 6x + 9) + (y^2 + 4y + 4) = 3 + 9 + 4
-
-Rewrite the left side as perfect squares:
+Rewrite each trinomial as a perfect square:
 
 (x - 3)^2 + (y + 2)^2 = 16
 
-Therefore, the canonical form is:
+This is the canonical form of the circle.
 
-(x - 3)^2 + (y + 2)^2 = 16
-
-**Step 4: Find the center and radius.**
+**3. Find the center and radius**
 
 The standard equation of a circle is:
 
 (x - h)^2 + (y - k)^2 = r^2
 
-Comparing this with the canonical form:
+Comparing it with:
 
 (x - 3)^2 + (y + 2)^2 = 16
 
-We obtain:
+we obtain:
 
-- Center: C = (3, -2)
-- Radius: r = 4
-- Diameter: d = 8
+h = 3
 
-The equation represents a circle because both squared terms have positive signs and equal coefficients.
+k = -2
 
-**Step 5: Verify two points using both forms.**
+r^2 = 16
+
+Therefore, the center is:
+
+C = (3, -2)
+
+The radius is:
+
+r = sqrt(16) = 4
+
+The diameter is:
+
+d = 2r = 8
+
+**4. Verify the equation using two points**
 
 We choose two simple points on the circle.
 
-First point: P1 = (7, -2)
+Point A = (7, -2)
 
-Using the original equation:
+First, substitute the point into the original equation:
 
 x^2 + y^2 - 6x + 4y - 3 = 0
-
-Substitute x = 7 and y = -2:
 
 7^2 + (-2)^2 - 6(7) + 4(-2) - 3 = 0
 
 49 + 4 - 42 - 8 - 3 = 0
 
-53 - 53 = 0
-
 0 = 0
 
-The point satisfies the original equation.
-
-Now, using the canonical form:
+Now substitute the same point into the canonical form:
 
 (x - 3)^2 + (y + 2)^2 = 16
 
@@ -111,29 +99,19 @@ Now, using the canonical form:
 
 16 = 16
 
-The point also satisfies the canonical form.
+Point A satisfies both equations.
 
-Second point: P2 = (3, 2)
+Point B = (3, 2)
 
-Using the original equation:
-
-x^2 + y^2 - 6x + 4y - 3 = 0
-
-Substitute x = 3 and y = 2:
+Substitute the point into the original equation:
 
 3^2 + 2^2 - 6(3) + 4(2) - 3 = 0
 
 9 + 4 - 18 + 8 - 3 = 0
 
-21 - 21 = 0
-
 0 = 0
 
-The point satisfies the original equation.
-
-Now, using the canonical form:
-
-(x - 3)^2 + (y + 2)^2 = 16
+Now substitute the same point into the canonical form:
 
 (3 - 3)^2 + (2 + 2)^2 = 16
 
@@ -141,20 +119,18 @@ Now, using the canonical form:
 
 16 = 16
 
-The point also satisfies the canonical form.
+Point B also satisfies both equations.
 
-Both selected points satisfy the original equation and the canonical form. This confirms that the transformation is correct.
+Both selected points satisfy the original equation and its canonical form, confirming that the transformation is correct.
 
 ## Conclusion
 
-The canonical form of the given equation is:
+The given second-degree equation represents a circle.
+
+Its canonical form is:
 
 (x - 3)^2 + (y + 2)^2 = 16
 
-The equation represents a circle with:
+The center is C = (3, -2), the radius is r = 4, and the diameter is d = 8.
 
-- Center: C = (3, -2)
-- Radius: r = 4
-- Diameter: d = 8
-
-Completing the square allows us to identify the center and radius. The verification of both selected points in the original and canonical equations confirms that the transformation is correct.
+The substitution of two selected points confirms that the original equation and the canonical form are equivalent.

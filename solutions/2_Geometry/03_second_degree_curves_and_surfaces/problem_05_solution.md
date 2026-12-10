@@ -1,7 +1,11 @@
 
 ## Question
 
-For x^2/16 - y^2/9 = 1, find the x-intercepts, the asymptotes, and make a sketch. Explain why the asymptotes describe the behavior of the curve far from the center.
+For the hyperbola
+
+x^2/16 - y^2/9 = 1
+
+find the intercepts with the x-axis, the asymptotes, and make a sketch. Explain why the asymptotes describe the behavior of the curve far from the center.
 
 ## Solution
 
@@ -13,35 +17,26 @@ The standard equation of a horizontal hyperbola centered at the origin is:
 
 x^2/a^2 - y^2/b^2 = 1
 
-Comparing the given equation with the standard form, we obtain:
+Comparing the equations:
 
-a^2 = 16  =>  a = 4
+a^2 = 16, so a = 4
 
-b^2 = 9   =>  b = 3
+b^2 = 9, so b = 3
 
-**Step 1: Identify the center and the main features.**
-
-Since there are no shifts in the equation, the center is at the origin.
-
-The main features are:
+Therefore, the hyperbola has the following features:
 
 - Center: C = (0, 0)
 - Semi-transverse axis: a = 4
 - Semi-conjugate axis: b = 3
-- Transverse axis: x-axis
+- Transverse axis: Horizontal
 - Opening direction: Left and right
+- Vertices: (-4, 0) and (4, 0)
 
-The vertices are:
-
-V1 = (-4, 0)
-
-V2 = (4, 0)
-
-**Step 2: Find the x-intercepts.**
+**Finding the x-intercepts**
 
 To find the x-intercepts, set y = 0:
 
-x^2/16 - 0/9 = 1
+x^2/16 - 0^2/9 = 1
 
 x^2/16 = 1
 
@@ -53,9 +48,21 @@ Therefore, the x-intercepts are:
 
 (-4, 0) and (4, 0).
 
-**Step 3: Find the asymptotes.**
+**Finding the y-intercepts**
 
-For a horizontal hyperbola centered at the origin, the asymptotes are:
+To check for y-intercepts, set x = 0:
+
+0^2/16 - y^2/9 = 1
+
+-y^2/9 = 1
+
+y^2 = -9
+
+Since the square of a real number cannot be negative, there are no real y-intercepts.
+
+**Finding the asymptotes**
+
+For a horizontal hyperbola, the asymptotes are given by:
 
 y = +/- (b/a)x
 
@@ -69,9 +76,7 @@ y = (3/4)x
 
 y = -(3/4)x
 
-Both asymptotes pass through the center (0, 0).
-
-**Step 4: Explain the behavior of the curve far from the center.**
+**Explaining the behavior far from the center**
 
 Starting from the original equation:
 
@@ -85,71 +90,41 @@ Multiply both sides by 9:
 
 y^2 = (9/16)x^2 - 9
 
-For large values of |x|, the constant term -9 becomes relatively small compared with the term containing x^2.
+For x values far from the origin, divide both sides by x^2:
 
-Therefore, the equation approaches:
+y^2/x^2 = 9/16 - 9/x^2
 
-y^2 = (9/16)x^2
+As |x| becomes very large, the term 9/x^2 approaches zero.
 
-Taking the square root gives:
+Therefore:
 
-y = +/- (3/4)x
+y^2/x^2 approaches 9/16
 
-These are exactly the equations of the asymptotes.
+Taking the square root:
 
-Therefore, the two branches approach their corresponding asymptotes as they extend farther away from the center. The distance between each branch and its asymptote becomes smaller, but they never intersect.
+y/x approaches +/- 3/4
 
-**Sketch:**
+This means that the branches of the hyperbola approach the lines:
 
-~~~text
-                         y
-                         |
-     :                   |                   :
-       :                 |                 :
-         :               |               :
-           :             |             :
-             :           |           :
-               :         |         :
-                 :       |       :
-                   :     |     :
-                     :   |   :
-                       : | :
-             _______     |     _______
-          .-'       '-.  |  .-'       '-.
-        .'             '.|.'             '.
-(-4,0) *-----------------C-----------------* (4,0) ---- x
-        '.             .'|'.             .'
-          '-.       .-'  |  '-.       .-'
-             -------     |     -------
-                       : | :
-                     :   |   :
-                   :     |     :
-                 :       |       :
-               :         |         :
-             :           |           :
-           :             |             :
-         :               |               :
-       :                 |                 :
-     :                   |                   :
-                         |
-~~~
+y = (3/4)x
 
-The two separate branches open to the left and right. The dotted diagonal lines represent the asymptotes. The branches approach these lines as they extend farther away from the center.
+y = -(3/4)x
+
+These lines are the asymptotes. They describe the direction in which the branches extend as they move farther away from the center. The distance between each branch and its corresponding asymptote becomes smaller.
+
+![Exercise 5 - Hyperbola](images/exercise_05_hyperbola.png)
 
 ## Conclusion
 
-The equation
-
-x^2/16 - y^2/9 = 1
-
-represents a horizontal hyperbola centered at the origin.
+The equation x^2/16 - y^2/9 = 1 represents a horizontal hyperbola centered at the origin.
 
 Its main features are:
 
-- Center: C = (0, 0)
-- Semi-transverse axis: a = 4
-- Semi-conjugate axis: b = 3
+- Center: (0, 0)
+- Semi-transverse axis: 4
+- Semi-conjugate axis: 3
 - Vertices and x-intercepts: (-4, 0) and (4, 0)
+- No real y-intercepts
 - Asymptotes: y = (3/4)x and y = -(3/4)x
 
-The asymptotes describe the behavior of the hyperbola far from the center because its two branches approach these lines as they extend toward infinity.
+The asymptotes describe the behavior of the hyperbola far from its center because the branches get increasingly close to these lines as |x| becomes larger.

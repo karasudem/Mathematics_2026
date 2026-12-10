@@ -9,41 +9,23 @@ The given equation is:
 
 4x^2 + 9y^2 - 16x + 18y - 11 = 0
 
-To obtain the canonical form, we use the method of completing the square.
+**Step 1: Group the terms.**
 
-**Step 1: Group the terms containing the same variable.**
+Group the terms containing x and y:
 
 4(x^2 - 4x) + 9(y^2 + 2y) - 11 = 0
 
-**Step 2: Complete the square for x.**
+**Step 2: Complete the square.**
 
-Take half of the coefficient of x and square it:
+For the x-terms, take half of the coefficient of x and square it:
 
--4 / 2 = -2
+(-4/2)^2 = 4
 
-(-2)^2 = 4
+For the y-terms:
 
-Therefore:
+(2/2)^2 = 1
 
-x^2 - 4x + 4 = (x - 2)^2
-
-Since the coefficient outside the parentheses is 4, we add 4(4) = 16 to balance the equation.
-
-**Step 3: Complete the square for y.**
-
-Take half of the coefficient of y and square it:
-
-2 / 2 = 1
-
-1^2 = 1
-
-Therefore:
-
-y^2 + 2y + 1 = (y + 1)^2
-
-Since the coefficient outside the parentheses is 9, we add 9(1) = 9 to balance the equation.
-
-**Step 4: Rewrite the equation.**
+Add these values inside the respective parentheses:
 
 4(x^2 - 4x + 4) + 9(y^2 + 2y + 1) - 11 = 16 + 9
 
@@ -51,35 +33,55 @@ Rewrite the expressions as perfect squares:
 
 4(x - 2)^2 + 9(y + 1)^2 - 11 = 25
 
-Move the constant term to the right side:
+Move the constant term to the right-hand side:
 
 4(x - 2)^2 + 9(y + 1)^2 = 36
+
+**Step 3: Write the canonical form.**
 
 Divide both sides by 36:
 
 (x - 2)^2/9 + (y + 1)^2/4 = 1
 
-Therefore, the canonical form is:
+This is the canonical form of an ellipse.
 
-(x - 2)^2/9 + (y + 1)^2/4 = 1
-
-**Step 5: Find the center and semiaxis lengths.**
+**Step 4: Find the center and semiaxis lengths.**
 
 The standard equation of an ellipse is:
 
 (x - h)^2/a^2 + (y - k)^2/b^2 = 1
 
-Comparing this with the canonical form, we obtain:
+Comparing the equations, we obtain:
 
-- Center: C = (2, -1)
-- Horizontal semiaxis: a = 3
-- Vertical semiaxis: b = 2
-- Major axis length: 6
-- Minor axis length: 4
+h = 2
 
-Since the horizontal semiaxis is longer than the vertical semiaxis, the major axis is horizontal.
+k = -1
 
-**Step 6: Check the coordinates of the center in the original equation.**
+a^2 = 9
+
+b^2 = 4
+
+Therefore, the center is:
+
+C = (2, -1)
+
+The horizontal semiaxis length is:
+
+a = sqrt(9) = 3
+
+The vertical semiaxis length is:
+
+b = sqrt(4) = 2
+
+The full axis lengths are:
+
+Major axis = 2a = 6
+
+Minor axis = 2b = 4
+
+Since 3 > 2, the major axis is horizontal.
+
+**Step 5: Check the coordinates of the center.**
 
 The center is:
 
@@ -95,34 +97,33 @@ Substitute x = 2 and y = -1 into the left-hand side of the original equation:
 
 = -36
 
-Therefore, the value of the original left-hand side at the center is:
-
--36
-
-We can also rewrite the original equation as:
+This result is consistent with the original equation written in completed-square form:
 
 4(x - 2)^2 + 9(y + 1)^2 - 36 = 0
 
-At the center (2, -1), both squared terms become zero:
+At the center (2, -1), both squared terms are zero:
 
 4(0)^2 + 9(0)^2 - 36 = -36
 
-This confirms that the value is consistent with the canonical form, where the sum of the two squared terms is zero at the center.
+Therefore, substituting the center into the original equation and the equivalent completed-square equation gives the same value.
 
 ## Conclusion
 
-The canonical form of the given equation is:
+The given equation represents an ellipse.
+
+Its canonical form is:
 
 (x - 2)^2/9 + (y + 1)^2/4 = 1
 
-The equation represents an ellipse with:
+The center is:
 
-- Center: C = (2, -1)
+C = (2, -1)
+
+The semiaxis lengths are:
+
 - Horizontal semiaxis: a = 3
 - Vertical semiaxis: b = 2
-- Major axis length: 6
-- Minor axis length: 4
 
-The major axis is horizontal because the horizontal semiaxis is longer.
+The major axis is horizontal and has length 6. The minor axis has length 4.
 
-Substituting the center coordinates into the original equation gives -36, which is consistent with the completed-square form.
+Substituting the center into the original equation gives -36. The completed-square form gives the same value, confirming that the transformation is correct.

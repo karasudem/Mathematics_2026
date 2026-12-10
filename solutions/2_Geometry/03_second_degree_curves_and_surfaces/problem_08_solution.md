@@ -1,11 +1,11 @@
 
 ## Question
 
-Reduce the equation
+Reduce the equation of the sphere
 
 x^2 + y^2 + z^2 - 4x + 2y - 6z - 2 = 0
 
-to canonical form. Find the center and radius of the sphere. Give two points on the sphere and verify that they satisfy the original equation.
+to canonical form. Find its center and radius, give two points on the sphere, and check that they satisfy the original and canonical equations.
 
 ## Solution
 
@@ -13,63 +13,41 @@ The given equation is:
 
 x^2 + y^2 + z^2 - 4x + 2y - 6z - 2 = 0
 
-To obtain the canonical form, we use the method of completing the square for all three variables.
+**Step 1: Group the terms.**
 
-**Step 1: Group the terms containing the same variable.**
+Group the terms containing the same variables:
 
 (x^2 - 4x) + (y^2 + 2y) + (z^2 - 6z) = 2
 
-**Step 2: Complete the square for x.**
+**Step 2: Complete the square.**
 
-Take half of the coefficient of x and square it:
+For the x-terms:
 
--4 / 2 = -2
+(-4/2)^2 = 4
 
-(-2)^2 = 4
+For the y-terms:
 
-Therefore:
+(2/2)^2 = 1
 
-x^2 - 4x + 4 = (x - 2)^2
+For the z-terms:
 
-**Step 3: Complete the square for y.**
+(-6/2)^2 = 9
 
-Take half of the coefficient of y and square it:
-
-2 / 2 = 1
-
-1^2 = 1
-
-Therefore:
-
-y^2 + 2y + 1 = (y + 1)^2
-
-**Step 4: Complete the square for z.**
-
-Take half of the coefficient of z and square it:
-
--6 / 2 = -3
-
-(-3)^2 = 9
-
-Therefore:
-
-z^2 - 6z + 9 = (z - 3)^2
-
-**Step 5: Rewrite the equation.**
-
-Add the missing values 4, 1, and 9 to both sides:
+Add these values to both sides:
 
 (x^2 - 4x + 4) + (y^2 + 2y + 1) + (z^2 - 6z + 9) = 2 + 4 + 1 + 9
 
-Rewrite the expressions as perfect squares:
+Simplify the right-hand side:
+
+(x^2 - 4x + 4) + (y^2 + 2y + 1) + (z^2 - 6z + 9) = 16
+
+Rewrite each expression as a perfect square:
 
 (x - 2)^2 + (y + 1)^2 + (z - 3)^2 = 16
 
-Therefore, the canonical form is:
+This is the canonical form of the sphere.
 
-(x - 2)^2 + (y + 1)^2 + (z - 3)^2 = 16
-
-**Step 6: Find the center and radius.**
+**Step 3: Find the center and radius.**
 
 The standard equation of a sphere is:
 
@@ -77,25 +55,43 @@ The standard equation of a sphere is:
 
 Comparing the equations, we obtain:
 
-- Center: C = (2, -1, 3)
-- Radius: r = 4
-- Diameter: d = 8
+h = 2
 
-The equation represents a sphere because the three squared terms have equal positive coefficients and their sum is equal to a positive constant.
+k = -1
 
-**Step 7: Verify two points on the sphere.**
+l = 3
 
-We choose two simple points by moving 4 units from the center along the coordinate axes.
+r^2 = 16
 
-First point:
+Therefore, the center is:
 
-P1 = (6, -1, 3)
+C = (2, -1, 3)
 
-Using the original equation:
+The radius is:
+
+r = sqrt(16) = 4
+
+**Step 4: Choose two points on the sphere.**
+
+We choose two points by moving 4 units from the center along the positive x-axis and positive y-axis.
+
+Point A:
+
+A = (6, -1, 3)
+
+Point B:
+
+B = (2, 3, 3)
+
+Both points are at a distance of 4 units from the center.
+
+**Step 5: Verify the points using the original equation.**
+
+For Point A = (6, -1, 3):
+
+Substitute the coordinates into the original equation:
 
 x^2 + y^2 + z^2 - 4x + 2y - 6z - 2 = 0
-
-Substitute x = 6, y = -1, and z = 3:
 
 6^2 + (-1)^2 + 3^2 - 4(6) + 2(-1) - 6(3) - 2 = 0
 
@@ -105,56 +101,60 @@ Substitute x = 6, y = -1, and z = 3:
 
 0 = 0
 
-Therefore, P1 satisfies the original equation.
+Now verify Point A using the canonical form:
 
-Second point:
+(6 - 2)^2 + (-1 + 1)^2 + (3 - 3)^2 = 16
 
-P2 = (2, 3, 3)
+4^2 + 0^2 + 0^2 = 16
 
-Using the original equation:
+16 = 16
+
+Point A satisfies both equations.
+
+For Point B = (2, 3, 3):
+
+Substitute the coordinates into the original equation:
 
 2^2 + 3^2 + 3^2 - 4(2) + 2(3) - 6(3) - 2 = 0
 
 4 + 9 + 9 - 8 + 6 - 18 - 2 = 0
 
-28 - 28 = 0
+22 - 22 = 0
 
 0 = 0
 
-Therefore, P2 also satisfies the original equation.
-
-Both points can also be checked using the canonical form.
-
-For P1 = (6, -1, 3):
-
-(6 - 2)^2 + (-1 + 1)^2 + (3 - 3)^2 = 16
-
-16 + 0 + 0 = 16
-
-For P2 = (2, 3, 3):
+Now verify Point B using the canonical form:
 
 (2 - 2)^2 + (3 + 1)^2 + (3 - 3)^2 = 16
 
-0 + 16 + 0 = 16
+0^2 + 4^2 + 0^2 = 16
 
-Both points satisfy the canonical form as well.
+16 = 16
+
+Point B also satisfies both equations.
+
+Both selected points satisfy the original equation and the canonical form, confirming that the transformation is correct.
 
 ## Conclusion
 
-The canonical form of the given sphere is:
+The given equation represents a sphere.
+
+Its canonical form is:
 
 (x - 2)^2 + (y + 1)^2 + (z - 3)^2 = 16
 
-The sphere has the following features:
+The center is:
 
-- Center: C = (2, -1, 3)
-- Radius: r = 4
-- Diameter: d = 8
+C = (2, -1, 3)
+
+The radius is:
+
+r = 4
 
 The two selected points are:
 
-P1 = (6, -1, 3)
+A = (6, -1, 3)
 
-P2 = (2, 3, 3)
+B = (2, 3, 3)
 
-Both points satisfy the original equation and the canonical form, confirming that the transformation is correct.
+Both points satisfy the original equation and the canonical form, confirming that the sphere equation has been transformed correctly.

@@ -9,91 +9,75 @@ The given equation is:
 
 y^2 = 12x
 
-The standard equation of a parabola opening to the right is:
+**Step 1: Compare with the standard form.**
+
+The standard equation of a horizontal parabola is:
 
 y^2 = 4px
 
-Comparing the given equation with the standard form, we obtain:
+Comparing the two equations:
 
 4p = 12
 
+p = 12/4
+
 p = 3
 
-**Step 1: Identify the vertex.**
+**Step 2: Find the vertex and axis of symmetry.**
 
-The standard equation has its vertex at the origin when there are no shifts in x or y.
+The vertex of the parabola is:
 
-Therefore:
+V = (0, 0)
 
-- Vertex: V = (0, 0)
+The axis of symmetry is the x-axis:
 
-**Step 2: Identify the axis of symmetry.**
+y = 0
 
-Since the variable y is squared and x has degree one, the axis of symmetry is the x-axis.
+**Step 3: Determine the opening direction.**
 
-Therefore:
+Since p = 3 is positive, the parabola opens to the right, in the positive x-direction.
 
-- Axis of symmetry: x-axis (y = 0)
+The focus is:
 
-**Step 3: Identify the opening direction.**
+F = (p, 0) = (3, 0)
 
-The coefficient of x is positive.
+The directrix is:
 
-Therefore, the parabola opens to the right.
+x = -p = -3
 
-- Opening direction: Right
+**Step 4: Find points for x = 3.**
 
-**Step 4: Find points on the parabola for x = 3.**
-
-Substitute x = 3 into the given equation:
+Substitute x = 3 into the original equation:
 
 y^2 = 12(3)
 
 y^2 = 36
 
-Take the square root of both sides:
-
-y = +/- 6
+y = ±6
 
 Therefore, the two points are:
 
-P1 = (3, 6)
+A = (3, 6)
 
-P2 = (3, -6)
+B = (3, -6)
 
 These points are symmetric with respect to the x-axis.
 
-**Sketch:**
+## Sketch
 
-~~~text
-                  y
-                  |
-              6   |                 * (3,6)
-                  |             .'
-                  |          .'
-                  |       .'
-                  |    .'
-------------------V------------------------ x
-                  |    '. 
-                  |       '.
-                  |          '.
-              -6  |             * (3,-6)
-                  |
-~~~
+![Exercise 4 – Parabola](images/exercise_04_parabola.png)
 
-The vertex is V = (0, 0). The parabola opens to the right, and the points (3, 6) and (3, -6) lie on the curve.
+The sketch shows the vertex at (0, 0), the focus at (3, 0), the directrix x = -3, and the two points (3, 6) and (3, -6).
 
 ## Conclusion
 
-The equation y^2 = 12x represents a parabola with the following features:
+The equation y^2 = 12x represents a parabola.
 
 - Vertex: V = (0, 0)
-- Axis of symmetry: x-axis
+- Axis of symmetry: y = 0
 - Opening direction: Right
-- Parameter: p = 3
+- Focus: F = (3, 0)
+- Directrix: x = -3
+- Points for x = 3: (3, 6) and (3, -6)
 
-For x = 3, the corresponding points are:
-
-(3, 6) and (3, -6).
-
-The two points are symmetric with respect to the x-axis, which is the axis of symmetry of the parabola.
+The parabola opens to the right because p is positive. The two calculated points are symmetric about the x-axis.

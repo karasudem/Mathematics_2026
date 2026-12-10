@@ -19,61 +19,45 @@ z = x^2 + y^2
 
 When x = 0:
 
+z = 0^2 + y^2
+
+Therefore:
+
 z = y^2
 
-This is an upward-opening parabola in the yz-plane.
+This is an upward-opening parabola in the yz-plane. Its vertex is at the origin (0, 0, 0).
 
 When y = 0:
 
+z = x^2 + 0^2
+
+Therefore:
+
 z = x^2
 
-This is an upward-opening parabola in the xz-plane.
+This is an upward-opening parabola in the xz-plane. Its vertex is at the origin (0, 0, 0).
 
 When z = c:
 
+c = x^2 + y^2
+
+Therefore:
+
 x^2 + y^2 = c
 
-If c > 0, the cross-section is a circle with radius:
+There are three cases:
 
-r = sqrt(c)
+- If c > 0, the cross-section is a circle centered at (0, 0, c) in the plane z = c, with radius:
 
-If c = 0, the cross-section is a single point at the origin.
+  r = sqrt(c)
 
-If c < 0, there are no real points.
+- If c = 0, the cross-section is a single point at the origin (0, 0, 0).
 
-Therefore, the surface is an elliptic paraboloid opening upward along the positive z-axis. Its horizontal cross-sections are circles that become larger as z increases.
+- If c < 0, there are no real points because the sum of two squares cannot be negative.
 
-Cross-section sketches:
+As c increases, the radius of the circular cross-section increases.
 
-x = 0 (yz-plane):
-
-       z
-       |
-     \ | /
-      \|/
-       |
-       +------ y
-
-y = 0 (xz-plane):
-
-       z
-       |
-     \ | /
-      \|/
-       |
-       +------ x
-
-z = c (horizontal plane, c > 0):
-
-        y
-        |
-      .---.
-    .'     '.
-   /    +    \
-   '.       .'
-     '-----'
-        |
-        +------ x
+Therefore, the surface is an elliptic paraboloid opening upward along the positive z-axis. It has a bowl shape.
 
 For the second surface:
 
@@ -81,72 +65,68 @@ z = x^2 - y^2
 
 When x = 0:
 
-z = -y^2
-
-This is a downward-opening parabola in the yz-plane.
-
-When y = 0:
-
-z = x^2
-
-This is an upward-opening parabola in the xz-plane.
-
-When z = c:
-
-x^2 - y^2 = c
-
-If c > 0, the cross-section is a hyperbola opening in the positive and negative x-directions.
-
-If c < 0, the cross-section is a hyperbola opening in the positive and negative y-directions.
-
-If c = 0:
-
-x^2 - y^2 = 0
-
-(x - y)(x + y) = 0
+z = 0^2 - y^2
 
 Therefore:
 
-y = x  or  y = -x
+z = -y^2
 
-The cross-section consists of two intersecting straight lines.
+This is a downward-opening parabola in the yz-plane. Its vertex is at the origin (0, 0, 0).
+
+When y = 0:
+
+z = x^2 - 0^2
+
+Therefore:
+
+z = x^2
+
+This is an upward-opening parabola in the xz-plane. Its vertex is at the origin (0, 0, 0).
+
+When z = c:
+
+c = x^2 - y^2
+
+Therefore:
+
+x^2 - y^2 = c
+
+There are three cases:
+
+- If c > 0, the cross-section is a hyperbola opening in the positive and negative x-directions.
+
+- If c < 0, rearranging gives:
+
+  y^2 - x^2 = -c
+
+  The cross-section is a hyperbola opening in the positive and negative y-directions.
+
+- If c = 0:
+
+  x^2 - y^2 = 0
+
+  Factorizing:
+
+  (x - y)(x + y) = 0
+
+  Therefore:
+
+  y = x or y = -x
+
+  The cross-section consists of two intersecting straight lines in the plane z = 0.
+
+The horizontal cross-sections change their orientation depending on whether c is positive or negative.
 
 This surface is called a hyperbolic paraboloid. It has a saddle shape because it curves upward in the x-direction and downward in the y-direction.
 
-Cross-section sketches:
+The first surface has a bowl shape, while the second surface has a saddle shape. Their vertical and horizontal cross-sections clearly show this difference.
 
-x = 0 (yz-plane):
-
-       z
-       |
-       +------ y
-      / \
-     /   \
-    /     \
-
-y = 0 (xz-plane):
-
-       z
-       |
-     \ | /
-      \|/
-       |
-       +------ x
-
-z = 0 (horizontal plane):
-
-       y
-       |
-      / \
-     /   \
-----+-----+---- x
-   /       \
-  /         \
-
-The first surface has a bowl shape, while the second surface has a saddle shape. Their vertical cross-sections and horizontal cross-sections clearly show this difference.
+![Exercise 10 - Elliptic and hyperbolic paraboloids](images/exercise_10_surfaces.png)
 
 ## Conclusion
 
 The equation z = x^2 + y^2 represents an elliptic paraboloid with circular horizontal cross-sections and upward-opening vertical parabolas.
 
-The equation z = x^2 - y^2 represents a hyperbolic paraboloid with a saddle shape. Its vertical cross-sections curve in opposite directions, and its horizontal cross-sections are hyperbolas, except at z = 0, where they are two intersecting lines.
+The equation z = x^2 - y^2 represents a hyperbolic paraboloid with a saddle shape. Its vertical cross-sections curve in opposite directions, and its horizontal cross-sections are hyperbolas for c != 0 and two intersecting straight lines for c = 0.
+
+These cross-sections clearly demonstrate the geometric differences between the two surfaces.
